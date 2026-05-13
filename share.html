@@ -123,7 +123,7 @@ html, body {
     <div id="qrcode"></div>
     <div>
       <p class="qr-title">扫码查看<br>完整个人主页</p>
-      <p class="qr-url">himaoning.netlify.app</p>
+      <p class="qr-url">himaoning.github.io/maoning-website</p>
       <p class="qr-sub">含案例 · 经历 · 联系方式</p>
     </div>
   </div>
@@ -139,12 +139,12 @@ html, body {
   </div>
 </div>
 
-<a href="https://himaoning.netlify.app/" class="visit-btn" id="visitBtn" style="display:none;">直接访问个人主页 →</a>
+<a href="https://himaoning.github.io/maoning-website/" class="visit-btn" id="visitBtn" style="display:none;">直接访问个人主页 →</a>
 
 <script>
 // 先生成二维码，再渲染卡片
 new QRCode(document.getElementById("qrcode"), {
-  text: "https://himaoning.netlify.app/",
+  text: "https://himaoning.github.io/maoning-website/",
   width: 76, height: 76,
   colorDark: "#0e0d0b", colorLight: "#ffffff",
   correctLevel: QRCode.CorrectLevel.M
